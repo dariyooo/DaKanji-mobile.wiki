@@ -3,6 +3,6 @@
 This is the complete wiki for DaKanji.
 
 ## Outline
-* [Deep Linking]
-* [Testing]
+* [Deep Linking](https://github.com/CaptainDario/DaKanji-Mobile/wiki/DeepLinking)
+* [Testing](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Testing)
 
