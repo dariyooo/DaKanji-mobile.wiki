@@ -13,7 +13,7 @@ Example:
 > If you want to link to japandict.com with the search url: <code>https://www.japandict.com/%X%</code>
 > Setting the link to <code>dakanji://dakanji/URL/https://www/japandict.com/%X%</code> is all one needs to do.
 
-A table with all supported deep links can be found [here]().
+A table with all supported deep links can be found [here](https://htmlpreview.github.io/?https://github.com/CaptainDario/DaKanji-Mobile/blob/main/docs/deeplink_examples.html).
 You can try them out directly in your browser.
 
 
