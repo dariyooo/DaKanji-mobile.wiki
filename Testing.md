@@ -1,8 +1,10 @@
 # DaKanji - Testing
 
 This section of the wiki contains the current testing guide.
-It contains of a general testing section and also of platform specific sections.
+It contains of a general testing section (those test should be run on all supported platforms> and also of platform specific sections.
 
 ## General
 
 ## Android
+
+## Automated tests
