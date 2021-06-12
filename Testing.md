@@ -7,15 +7,24 @@ It contains of a general testing section (those test should be run on all suppor
 1. Drawing
     |       action       | expected result |
     | :----------------- | :-------------- |
-    | Draw: 兄   | should recognize the character|
-    | delete **all** strokes with the undo-button | canvas should be clear |
-    | Draw: ふ   | should recognize the character|
-    | delete **all** strokes with the clear-all-button | canvas should be clear |
-    | Draw: ギ   | should recognize the character|
-    | delete **two** strokes with the undo-button than clear with the clear-all-button | canvas should be clear |
-    | press undo-button | nothing should happen |
-    | press clear-all-button | nothing should happen |
-1. Settings
+    | Draw: 兄   | Should recognize the character|
+    | Delete **all** strokes with the undo-button | Canvas should be clear |
+    | Draw: ふ   | Should recognize the character|
+    | Delete **all** strokes with the clear-all-button | Canvas should be clear |
+    | Draw: ギ   | Should recognize the character|
+    | Delete **two** strokes with the undo-button <br/> than clear with the clear-all-button | Canvas should be clear |
+    | Press undo-button | Nothing should happen |
+    | Press clear-all-button | Nothing should happen |
+    | Draw: 音   | Should recognize the character |
+    | Double tap the predicted 音| 音should be added to search-box |
+    | Draw: 読   | Should recognize the character |
+    | Double tap the predicted 読| 読 should be added to search-box |
+    | Draw: み   | Should recognize the character |
+    | Double tap the predicted み| み should be added to search-box |
+    | Long press the search-box | The whole word should be searched in a dictionary |
+    | Swipe left on the search-box | み should be removed from the search-box |
+    | Double-tap the search-box | The search-box should be empty |
+
 
 ## Android
 * Takoboto
