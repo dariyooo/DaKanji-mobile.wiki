@@ -1,5 +1,5 @@
 * [Welcome to the wiki!](https://github.com/CaptainDario/DaKanji-Mobile/wiki)
-* Users Guide
+* [Users Guide](https://github.com/CaptainDario/DaKanji-Mobile/wiki/users_guide)
     * [Drawing]()
     * [Settings]()
 * [Deep Linking](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Deep-Linking)
