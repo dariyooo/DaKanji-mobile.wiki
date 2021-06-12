@@ -1,8 +1,7 @@
-This app was developed using dart, the flutter framework and Tensorflow (lite).
-Tensorflow (lite). <br/>
+This app was developed using dart, the flutter framework and Tensorflow (lite). <br/>
 The Machine Learning project can be found [here](https://github.com/CaptainDario/DaKanji-ML). </br><br/>
 
-To set up an development environment first this repository needs to be cloned:
+To set up an development environment, first this repository needs to be cloned:
 ```
 git clone https://github.com/CaptainDario/DaKanji-Mobile
 ```
