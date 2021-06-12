@@ -14,5 +14,5 @@ flutter pub get
 
 Now the TensorFlow lite interpreter needs to be compiled. For this refer to the [`tflite_flutter` package](https://github.com/am15h/tflite_flutter_plugin/wiki)
 
-Additionally the tflite models need to be copied from the Machine Learning repository.
-Go to [the release page](https://github.com/CaptainDario/DaKanji-ML/releases) and download the models and move them to the `dakanji\assets\`
+Additionally the tflite models (and their labels) need to be copied from the Machine Learning repository.
+Go to [the release page](https://github.com/CaptainDario/DaKanji-ML/releases), download the files and move them to the `dakanji\assets\`
