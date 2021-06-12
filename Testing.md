@@ -51,4 +51,4 @@ It contains of a general testing section (those test should be run on all suppor
 Currently there is no automated testing 😢.
 However in the future the general section will become an automated test.
 
-If you want to contribute to this project that would be a welcomed addition.
+If you want to contribute to this project, tests would be a welcomed addition.
