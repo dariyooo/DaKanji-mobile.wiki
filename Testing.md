@@ -30,6 +30,8 @@ It contains of a general testing section (those test should be run on all suppor
 
 
 ## Android
+**Note:** Deep links can easily be tested on [this site](https://htmlpreview.github.io/?https://github.com/CaptainDario/DaKanji-Mobile/blob/main/docs/deeplink_examples.html)
+
 1. Drawing
     |       action       | expected result |
     | :----------------- | :-------------- |
@@ -37,13 +39,13 @@ It contains of a general testing section (those test should be run on all suppor
     | Open a prediction in Aedict | Should open Aedict and show the character |
     | Open a prediction in Akebi | Should open Akebi and show the character |
     | Open a prediction with a system translator | Should open the system translator and show the character |
-    | Deep Linking: | |
-    | Deep Linking: | |
-    | Deep Linking: | |
-    | Deep Linking: | |
-    | Deep Linking: | |
-    | Deep Linking: | |
-    | Deep Linking: | |
+    | Deep Linking: jisho.org | Searching predictions after opening the app <br/> with deep linking, links back to jisho |
+    | Deep Linking: wadoku.de | Searching predictions after opening the app <br/> with deep linking, links back to wadoku |
+    | Deep Linking: weblio.org | Searching predictions after opening the app <br/> with deep linking, links back to weblio |
+    | Deep Linking: custom URL | Searching predictions after opening the app <br/> with deep linking, links back to custom URL|
+    | Deep Linking: Takoboto (app) | Searching predictions after opening the app <br/> with deep linking, links back to Takoboto |
+    | Deep Linking: Aedict (app) | Searching predictions after opening the app <br/> with deep linking, links back to Aedict |
+    | Deep Linking: Akebi (app) | Searching predictions after opening the app <br/> with deep linking, links back to Akebi |
 
 ## Automated tests
 Currently there is no automated testing 😢.
