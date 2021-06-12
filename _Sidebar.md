@@ -5,3 +5,5 @@
     * [Updating the icon]()
     * [Building an executable](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Building-an-executable)
 * [Testing](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Testing)
+    * [General](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Testing#general)
+    * [Android](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Testing#android)
