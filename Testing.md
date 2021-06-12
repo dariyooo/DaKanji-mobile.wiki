@@ -24,13 +24,26 @@ It contains of a general testing section (those test should be run on all suppor
     | Long press the search-box | The whole word should be searched in a dictionary |
     | Swipe left on the search-box | み should be removed from the search-box |
     | Double-tap the search-box | The search-box should be empty |
+    | Setting: "a custom URL" = "www.japandict.com/%X%" | Predictions open japandict |
+    | Setting: "Invert long/short press" | Inverts the short long press behavior |
+    | Setting: "Empty canvas after double tap" | double tapping a prediction clears the canvas |
 
 
 ## Android
-* Takoboto
-* Aedict
-* Akebi
-* Google translator
+1. Drawing
+    |       action       | expected result |
+    | :----------------- | :-------------- |
+    | Open a prediction in Takoboto | Should open Takoboto and show the character |
+    | Open a prediction in Aedict | Should open Aedict and show the character |
+    | Open a prediction in Akebi | Should open Akebi and show the character |
+    | Open a prediction with a system translator | Should open the system translator and show the character |
+    | Deep Linking: | |
+    | Deep Linking: | |
+    | Deep Linking: | |
+    | Deep Linking: | |
+    | Deep Linking: | |
+    | Deep Linking: | |
+    | Deep Linking: | |
 
 ## Automated tests
 Currently there is no automated testing 😢.
