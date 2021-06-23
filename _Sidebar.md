@@ -4,6 +4,7 @@
     * [Setting up an environment](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Setting-up-a-development-environment)
     * [Updating the icon]()
     * [Building an executable](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Building-an-executable)
+      * [Android](https://github.com/am15h/tflite_flutter_plugin/issues/37)
 * [Testing](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Testing)
     * [General](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Testing#general)
     * [Android](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Testing#android)
