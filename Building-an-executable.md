@@ -1,4 +1,4 @@
-## Building tan executable
+## Building an executable
 
 ## Android
 To build the app as app bundle just invoke
