@@ -7,7 +7,7 @@ It contains of a general testing section (those test should be run on all suppor
 1. Drawing
     |       action       | expected result |
     | :----------------- | :-------------- |
-    | Draw: 兄   | Should recognize the character|
+    | Draw: 鬱   | Should recognize the character|
     | Delete **all** strokes with the undo-button | Canvas should be clear |
     | Draw: ふ   | Should recognize the character|
     | Delete **all** strokes with the clear-all-button | Canvas should be clear |
