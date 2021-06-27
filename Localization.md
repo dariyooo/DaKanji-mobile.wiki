@@ -1,0 +1,1 @@
+To easily add and manage localizations you can use [i18n manager](https://www.electronjs.org/apps/i18n-manager).
