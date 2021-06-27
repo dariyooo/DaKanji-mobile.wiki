@@ -1,4 +1,5 @@
 To easily add and manage localizations you can use [i18n manager](https://www.electronjs.org/apps/i18n-manager).
+You need to open the localization folder (`assets\translations`) with it and add your translations there.
 
 PR's for new languages are always welcome.
 Just add a file called `"your-language-code".json` to `./assets/translations/` and fill all the necessary fields with i18n manager.
