@@ -4,7 +4,7 @@ PR's for new languages are always welcome.
 Just add a file called `"your-language-code".json` to `./assets/translations/` and fill all the necessary fields with i18n manager.
 Than open a PR and your language will be included in the next release of DaKanji.
 
-## Generating the code files from the `json` files
+## Generating the code files from the json-files
 
 The following commands have to be run in the top folder of the project.
 They generate the code files to provide internationalization.
