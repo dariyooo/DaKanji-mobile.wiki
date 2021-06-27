@@ -2,7 +2,7 @@
 * [Deep Linking](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Deep-Linking)
 * Development
     * [Setting up an environment](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Setting-up-a-development-environment)
-    * [Internationalization and localization](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Localization)
+    * [Internationalization and localization](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Internationalization-and-localization)
     * [Updating the icons](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Updating-icons)
     * [Building an executable](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Building-an-executable)
       * [Android](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Building-an-executable#android)
