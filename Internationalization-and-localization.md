@@ -7,9 +7,9 @@ Finally open a PR and your language will be included in the next release of DaKa
 
 ## Generating the code files from the json-files
 
-The following command generates the localization files for the flutter project from the i18n files.
+The following command (python in PATH needed) generates the localization files for the flutter project from the i18n files.
 
-```
+``` bash
 python generate_localization.py
 ```
 
