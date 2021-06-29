@@ -7,15 +7,12 @@ Finally open a PR and your language will be included in the next release of DaKa
 
 ## Generating the code files from the json-files
 
-The following commands have to be run in the top folder of the project.
-They generate the code files to provide internationalization.
+The following command generates the localization files for the flutter project from the i18n files.
 
 ```
-flutter pub run easy_localization:generate -S assets/translations/ -O ./lib -o locales_json.dart -f json
-
-flutter pub run easy_localization:generate -S assets/translations/ -O ./lib -o locales_keys.dart -f keys
+python generate_localization.py
 ```
 
-Also do not forget to add the new locales in:
+**Important do not forget to add the new locales in:**
 * `ios/Runner/Info.plist`
 * `lib/main.dart`
