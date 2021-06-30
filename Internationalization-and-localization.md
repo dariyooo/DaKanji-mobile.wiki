@@ -21,6 +21,6 @@ The following command (python in PATH needed) generates the localization files f
 python generate_localization.py
 ```
 
-**Important do not forget to add the new locales in:**
+**Important: do not forget to add the new locales in:**
 * `ios/Runner/Info.plist`
 * `lib/main.dart`
