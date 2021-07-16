@@ -7,10 +7,10 @@ It contains of a general testing section (those test should be run on all suppor
 1. Drawing
     |       action       | expected result |
     | :----------------- | :-------------- |
-    | Draw: 鬱, 鷽, 鸞, 麌,  | Should recognize the character|
-    | Delete **all** strokes with the undo-button | Canvas should be clear |
-    | Draw: ふ   | Should recognize the character|
+    | Draw each of: 鬱, 鷽, 鸞, 麌, 贔, 蠻 | Should recognize the characters |
     | Delete **all** strokes with the clear-all-button | Canvas should be clear |
+    | Draw: ふ   | Should recognize the character|
+    | Delete **all** strokes with the undo-button | Canvas should be clear |
     | Draw: ギ   | Should recognize the character|
     | Delete **two** strokes with the undo-button <br/> than clear with the clear-all-button | Canvas should be clear |
     | Press undo-button | Nothing should happen |
