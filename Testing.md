@@ -7,8 +7,7 @@ It contains of a general testing section (those test should be run on all suppor
 1. Drawing
     |       action       | expected result |
     | :----------------- | :-------------- |
-    | Draw each of: 鬱, 鷽, 鸞, 麌, 贔, 蠻 | Should recognize the characters |
-    | Delete **all** strokes with the clear-all-button | Canvas should be clear |
+    | Draw each of: 鬱, 鷽, 鸞, 麌, 贔, 蠻 and use the clear all afterwards| Should recognize the characters |
     | Draw: ふ   | Should recognize the character|
     | Delete **all** strokes with the undo-button | Canvas should be clear |
     | Draw: ギ   | Should recognize the character|
