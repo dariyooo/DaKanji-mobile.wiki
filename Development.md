@@ -1,0 +1,70 @@
+## Setting up a development environment
+
+This app was developed using dart, the flutter framework and Tensorflow (lite). <br/>
+The Machine Learning project can be found [here](https://github.com/CaptainDario/DaKanji-ML). <br/>
+Flutter needs to be installed. For this please follow the [guide on the official website.](https://flutter.dev/docs/get-started/install)
+
+Now the repository of DaKanji needs to be cloned:
+```
+git clone https://github.com/CaptainDario/DaKanji-Mobile
+```
+
+Than all necessary packages need to be installed:
+
+```{bash}
+flutter pub get
+```
+
+## Internationalization and localization
+
+PR's for new languages or updates to existing ones are always welcome.
+
+To manage localizations you can use [i18n manager](https://www.electronjs.org/apps/i18n-manager).
+First add a `.json`-file with your language code (ex.: russian -> `ru.json`).
+Than open the localization folder (`assets\translations`) with i18n manager and fill all the necessary fields.
+Finally open a PR and your language will be included in the next release of DaKanji.
+
+### Important things to know
+While adding a translation a few things regarding syntax are important to know.
+| syntax | meaning |
+|:-----------------------------:|:---------:|
+| @:link | Link to a different i18n translation element <br> Ex.: @:dark will be replaced by the translation of the dark element. |
+| \[text which users sees\]\(url\)  | A link where the part in [] is the text the users sees. <br> And () is the url which the user will be redirected when clicking on it. |
+| WORDS_IN_CAPS_WITH_UNDERSCORE     | Those are variables which will be replaced by a value at runtime. <br> They should not be changed while translating. |
+
+## Generating the code files from the json-files
+
+The following command (python in PATH needed) generates the localization files for the flutter project from the i18n files.
+
+``` bash
+python generate_localization.py
+```
+
+**Important: do not forget to add the new locales in:**
+* `ios/Runner/Info.plist`
+* `lib/main.dart`
+Setting up the TensorFlow lite interpreter depends on the platform you want to develop for. Therefore refer to the [`tflite_flutter` package](https://github.com/am15h/tflite_flutter_plugin/wiki) for the installation.
+
+Additionally the tflite models (and their labels) need to be copied from the Machine Learning repository.
+Go to [the release page](https://github.com/CaptainDario/DaKanji-ML/releases), download the files and move them to the `dakanji\assets\`
+
+## Updating icons
+
+For updating the icons the [flutter_launcher_icons package](https://pub.dev/packages/flutter_launcher_icons/versions/0.8.1) was used.
+To update all icons, replace `media/icon.png` and run:
+```
+flutter pub run flutter_launcher_icons:main
+```
+
+## Editing Splashscreen
+
+For generating a splashscreen the [flutter_native_splash](https://pub.dev/packages/flutter_native_splash) package was used.
+The details of the splashscreen are stored in `flutter_native_splash.yaml`.
+
+To generate platform dependent splashscreens just invoke (in the root folder):
+```
+flutter pub run flutter_native_splash:create
+```
+
+## 
+
