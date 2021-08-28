@@ -15,6 +15,23 @@ Than all necessary packages need to be installed:
 flutter pub get
 ```
 
+## Platform dependent features
+This is a complete list of features which need platform dependent implementations.
+
+### Andorid
+
+* deep linking
+* dictionaries
+* TF Lite interpreter:
+  * Single Kanji CNN
+
+### iOS
+
+* deep linking
+* dictionaries
+* TF Lite interpreter:
+  * Single Kanji CNN
+
 ## Internationalization and localization
 
 PR's for new languages or updates to existing ones are always welcome.
