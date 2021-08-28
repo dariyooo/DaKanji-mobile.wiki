@@ -1,6 +1,6 @@
 * [Welcome to the wiki!](https://github.com/CaptainDario/DaKanji-Mobile/wiki)
 * [Deep Linking](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Deep-Linking)
-* Development
+* [Development](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Development)
     * [Setting up an environment](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Setting-up-a-development-environment)
     * [Internationalization and localization](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Internationalization-and-localization)
     * [Updating the icons](https://github.com/CaptainDario/DaKanji-Mobile/wiki/Updating-icons)
