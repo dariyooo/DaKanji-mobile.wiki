@@ -24,7 +24,8 @@ First add a `.json`-file with your language code (ex.: russian -> `ru.json`).
 Than open the localization folder (`assets\translations`) with i18n manager and fill all the necessary fields.
 Finally open a PR and your language will be included in the next release of DaKanji.
 
-### Important things to know
+__Important things to know:__
+
 While adding a translation a few things regarding syntax are important to know.
 | syntax | meaning |
 |:-----------------------------:|:---------:|
@@ -32,7 +33,7 @@ While adding a translation a few things regarding syntax are important to know.
 | \[text which users sees\]\(url\)  | A link where the part in [] is the text the users sees. <br> And () is the url which the user will be redirected when clicking on it. |
 | WORDS_IN_CAPS_WITH_UNDERSCORE     | Those are variables which will be replaced by a value at runtime. <br> They should not be changed while translating. |
 
-## Generating the code files from the json-files
+### Generating the code files from the json-files
 
 The following command (python in PATH needed) generates the localization files for the flutter project from the i18n files.
 
