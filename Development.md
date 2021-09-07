@@ -25,8 +25,6 @@ This is a (hopefully) complete table of features which need platform dependent i
 | os browser for dict |   ✔️    |      |
 |   Single Kanji CNN  |   ✔️    |      |
 
-* use default browser for look ups
-
 ## Internationalization and localization
 
 PR's for new languages or updates to existing ones are always welcome.
