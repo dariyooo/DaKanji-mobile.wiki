@@ -16,21 +16,16 @@ flutter pub get
 ```
 
 ## Platform dependent features
-This is a complete list of features which need platform dependent implementations.
+This is a (hopefully) complete table of features which need platform dependent implementations and if they are currently implemented.
 
-### Andorid
+|                     | Android  | iOS |
+| :-----------------: | :------: |:---:|
+|   app dictionaries  |   ✔️    |  ✔️ |
+|     deep linking    |   ✔️    |      |
+| os browser for dict |   ✔️    |      |
+|   Single Kanji CNN  |   ✔️    |      |
 
-* deep linking
-* dictionaries
-* TF Lite interpreter:
-  * Single Kanji CNN
-
-### iOS
-
-* deep linking
-* dictionaries
-* TF Lite interpreter:
-  * Single Kanji CNN
+* use default browser for look ups
 
 ## Internationalization and localization
 
