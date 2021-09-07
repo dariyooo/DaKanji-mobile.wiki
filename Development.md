@@ -55,7 +55,7 @@ While adding a translation a few things regarding syntax are important to know.
 The following command (python in PATH needed) generates the localization files for the flutter project from the i18n files.
 
 ``` bash
-python generate_localization.py
+python localization.py
 ```
 
 **Important: do not forget to add the new locales in:**
