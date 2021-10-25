@@ -18,12 +18,17 @@ flutter pub get
 ## Platform dependent features
 This is a (hopefully) complete table of features which need platform dependent implementations and if they are currently implemented.
 
-|                     | Android  | iOS |
-| :-----------------: | :------: |:---:|
-|   app dictionaries  |   ✔️    |  ✔️ |
-|     deep linking    |   ✔️    |      |
-| os browser for dict |   ✔️    |      |
-|   Single Kanji CNN  |   ✔️    |      |
+|                     | Android |  iOS  | Linux | MacOS | Web | Windows |
+|:-------------------:|:-------:|:-----:|:-----:|:-----:|:---:|:--------:
+| rate app in store   |    X    |   X ️  |   O   |   O   |  O  |    O    |
+| deep linking        |    X    |   X   |   O   |   O   |  O  |    O    |
+| app dictionaries    |    X    |   X   |   O   |   O   |  O  |    O    |
+| OS browser for dict |    X    |   X   |   O   |   O   |  O  |    X    |
+| WebView             |    X    |   X   |   W   |   W   |  X  |    W    |
+| Single Kanji CNN    |    X    |   X ️  |   O   |   O   |  W  |    X    |
+
+*Legend:*
+X - done | W - waiting for plugin / flutter | O - not started 
 
 ## Internationalization and localization
 
