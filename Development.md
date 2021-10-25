@@ -26,6 +26,7 @@ This is a (hopefully) complete table of features which need platform dependent i
 | OS browser for dict |    X    |   X   |   O   |   O   |  O  |    X    |
 | WebView             |    X    |   X   |   W   |   W   |  X  |    W    |
 | Single Kanji CNN    |    X    |   X ️  |   O   |   O   |  W  |    X    |
+| use system theme    |    X    |   X ️  |   O   |   O   |  O  |    X    |
 
 *Legend:*
 X - done | W - waiting for plugin / flutter | O - not started 
