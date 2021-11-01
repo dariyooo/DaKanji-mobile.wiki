@@ -24,7 +24,7 @@ This is a (hopefully) complete table of features which need platform dependent i
 | deep linking        |    X    |   X   |   O   |   O   |  O  |    O    |
 | app dictionaries    |    X    |   X   |   O   |   O   |  O  |    O    |
 | OS browser for dict |    X    |   X   |   O   |   O   |  O  |    X    |
-| WebView             |    X    |   X   |   W   |   W   |  X  |    W    |
+| WebView             |    X    |   X   |   W   |   W   |  W  |    W    |
 | Single Kanji CNN    |    X    |   X ️  |   O   |   O   |  W  |    X    |
 | use system theme    |    X    |   X ️  |   O   |   O   |  O  |    W    |
 
@@ -64,6 +64,10 @@ Setting up the TensorFlow lite interpreter depends on the platform you want to d
 
 Additionally the tflite models (and their labels) need to be copied from the Machine Learning repository.
 Go to [the release page](https://github.com/CaptainDario/DaKanji-ML/releases), download the files and move them to the `dakanji\assets\`
+
+## Screens, Popups and Overlays
+
+A complete overview of all screens, popups and oerlays can be found [here.](https://miro.com/app/board/o9J_lofHIy4=/?invite_link_id=922858576468)
 
 ## Updating icons
 
